@@ -110,3 +110,4 @@ An explanation of the commands that can be found on the bus can be found [here](
 - **2026, September**: Thanks to [@matzZz](https://github.com/matzZz) for a Home Assistant blueprint that sends a push notification with an "Open door" button when someone rings. [Details here](#doorbell-notification-on-your-phone)
 - **2026, October**: Thanks to Eladio for testing the board with Homey Pro. [Homey Pro quick guide](homey.md)
 - **2026, October**: Commands can be sent again until the device they are meant for acknowledges them (`send_attempts`), consecutive commands no longer need a delay between them, and reception is more reliable on noisy buses. A binary sensor can also acknowledge a call by itself (`ack`). [Options here](components/README.md)
+- **2026, November**: Fixed the build with ESPHome 2026.11.0, which stopped with `'str_sprintf' was not declared` when a `text_sensor` was configured. If your device failed to update, install it again.
